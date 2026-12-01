@@ -1,5 +1,8 @@
 # Faro de Viagem: páginas públicas
 
-Política de privacidade e suporte do app Faro de Viagem, publicadas pelo GitHub Pages.
+Página inicial, política de privacidade e suporte do app Faro de Viagem, e o jogo na web em `/jogar/`, publicados pelo GitHub Pages.
 
-Não edite estes arquivos à mão: eles são gerados por `npm run site` no repositório do app, a partir de `docs/privacidade.md` e `docs/suporte.md`.
+Não edite estes arquivos à mão. Eles são gerados no repositório do app (`curiosidades-de-viagem`):
+
+- as páginas da raiz, por `npm run site`, a partir de `docs/privacidade.md` e `docs/suporte.md`;
+- a pasta `jogar/`, por `npm run web:publicar -- ../farodeviagem`, a partir de `web/`.
