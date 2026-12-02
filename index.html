@@ -28,8 +28,8 @@
 body { margin:0; background:var(--petrol); color:var(--espresso); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 .wrap { max-width:1040px; margin-left:auto; margin-right:auto; padding-left:24px; padding-right:24px; }
 .narrow { max-width:760px; }
-header { padding-top:28px; padding-bottom:12px; }
-header img { width:220px; max-width:60%; height:auto; border-radius:14px; background:var(--cream); display:block; }
+header { padding-top:20px; padding-bottom:8px; }
+header img { width:200px; max-width:100%; height:auto; display:block; }
 nav { display:flex; gap:10px; flex-wrap:wrap; padding-bottom:24px; }
 nav a { color:var(--ivory); text-decoration:none; font-weight:700; padding:10px 14px; border-radius:99px; background:rgba(255,249,238,.14); min-height:44px; display:inline-flex; align-items:center; }
 nav a[aria-current="page"] { background:var(--gold); color:var(--espresso); }
@@ -43,11 +43,13 @@ th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vert
 footer { color:var(--cream); font-size:14px; }
 @media (max-width:360px) { body { font-size:16px; } .wrap { padding-left:16px; padding-right:16px; } }
 
-.hero { padding-top:16px; padding-bottom:48px; display:flex; gap:32px; align-items:center; color:var(--ivory); }
-.hero .fox { width:170px; height:auto; flex:none; }
+.hero { padding-top:20px; padding-bottom:36px; display:flex; gap:24px; align-items:center; color:var(--ivory); }
+.hero .fox { width:124px; height:auto; flex:none; }
 .hero h1 { color:var(--ivory); font-size:36px; max-width:640px; }
 .hero .lead { color:var(--cream); margin:10px 0; max-width:620px; font-size:18px; }
-.hero .soon { color:var(--gold); font-weight:700; margin:12px 0 0; }
+.hero .play { display:inline-flex; align-items:center; min-height:44px; padding:8px 16px; margin-top:4px; border-radius:10px; background:var(--gold); color:var(--espresso); font-weight:700; text-decoration:none; }
+.hero .play:focus-visible { outline:2px solid var(--ivory); outline-offset:3px; }
+.hero .soon { color:var(--cream); font-size:14px; margin:8px 0 0; }
 .hello { font-size:20px; font-weight:700; color:var(--petrol); margin:0; }
 .cards { list-style:none; padding:0; margin:20px 0 0; display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:28px 32px; }
 .card .ico { font-size:28px; line-height:1; }
@@ -56,18 +58,19 @@ footer { color:var(--cream); font-size:14px; }
 .text { max-width:720px; }
 .faq h3 { font-size:18px; margin:24px 0 4px; }
 .faq p { margin:0; }
-@media (max-width:600px) { .hero { flex-direction:column; text-align:center; padding-bottom:36px; } .hero h1 { font-size:27px; } .hero .fox { width:120px; } }
+@media (max-width:600px) { .hero { flex-direction:column; align-items:flex-start; gap:16px; padding-bottom:28px; } .hero h1 { font-size:27px; } .hero .fox { width:72px; align-self:flex-end; } }
 </style>
 </head>
 <body>
-<header class="wrap"><img src="logo.png" alt="Faro de Viagem"></header>
+<header class="wrap"><img src="logo-claro.png" width="600" height="147" alt="Faro de Viagem"></header>
 <section class="hero wrap">
-  <img class="fox" src="faisca.png" alt="A Faísca, raposa guia do Faro de Viagem">
   <div>
     <h1>Curiosidades para a família aprender sobre a viagem antes de ir</h1>
     <p class="lead">Monte um grupo com a família, escolha as cidades e joguem juntos. São mais de 140 cidades na biblioteca, com perguntas revisadas à mão.</p>
+    <a class="play" href="/jogar/">Jogar na web</a>
     <p class="soon">📱 Em breve na App Store, para iPhone.</p>
   </div>
+  <img class="fox" src="faisca.png" alt="">
 </section>
 <main><div class="wrap">
   <p class="hello">“Oi, eu sou a Faísca! Qual vai ser a nossa primeira aventura?”</p>
