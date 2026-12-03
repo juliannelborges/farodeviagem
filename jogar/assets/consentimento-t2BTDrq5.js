@@ -1,0 +1,7 @@
+import{a as e,r as t}from"./index-D8jQfpmh.js";import{Y as n,i as r,l as i}from"./App-CicT0kov.js";var a=e(),o=`ia-permitida`,s=`A ${n} usa inteligência artificial`,c=`Para preparar perguntas, livros, músicas e curiosidades, a ${n} usa o Claude, uma inteligência artificial da empresa Anthropic.
+
+Enviamos só o nome da cidade e o foco que vocês escreverem. Não enviamos e-mail, nomes, progresso nem as perguntas da família.
+
+Você pode desligar quando quiser, em Minha conta.`;async function l(e){try{let t=await e.getItem(o);return!!t&&JSON.parse(t)?.v===1}catch{return!1}}async function u(e,t=Date.now()){await e.setItem(o,JSON.stringify({v:1,at:t}))}var d=t(),f={getItem:async e=>{try{return window.localStorage.getItem(e)}catch{return null}},setItem:async(e,t)=>{try{window.localStorage.setItem(e,t)}catch{}},removeItem:async e=>{try{window.localStorage.removeItem(e)}catch{}}};function p(){let[e,t]=(0,a.useState)(!1),n=(0,a.useRef)(null),o=e=>{e&&u(f).catch(()=>{}),t(!1),n.current?.(e),n.current=null};return{pedir:async()=>await l(f)?!0:new Promise(e=>{n.current=e,t(!0)}),dialogo:(0,d.jsxs)(i,{aberto:e,titulo:s,onFechar:()=>o(!1),children:[c.split(`
+
+`).map((e,t)=>(0,d.jsx)(`p`,{children:e},t)),(0,d.jsxs)(`div`,{className:`dialogo-botoes`,children:[(0,d.jsx)(r,{tipo:`secundario`,onClick:()=>o(!1),autoFocus:!0,children:`Agora não`}),(0,d.jsx)(r,{onClick:()=>o(!0),children:`Concordo`})]})]})}}export{p as t};
