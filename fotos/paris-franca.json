@@ -1,0 +1,117 @@
+{
+ "cidade": "paris-franca",
+ "fotos": [
+  {
+   "local": "Torre Eiffel",
+   "arquivo": "fotos/paris-franca/torre-eiffel.jpg",
+   "largura": 800,
+   "altura": 1539,
+   "descricao": "A Torre Eiffel vista de baixo, num dia de céu azul.",
+   "autor": "Julie Anne Workman",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AEiffel_Tower_from_north_Avenue_de_New_York%2C_Aug_2010.jpg",
+   "esconder_na_pergunta": [
+    "6c840703-2f50-5ba2-b760-3fa9b2253f84"
+   ],
+   "_commons": "File:Eiffel Tower from north Avenue de New York, Aug 2010.jpg"
+  },
+  {
+   "local": "Museu do Louvre",
+   "arquivo": "fotos/paris-franca/museu-do-louvre.jpg",
+   "largura": 800,
+   "altura": 450,
+   "descricao": "O Palácio do Louvre, um prédio enorme e antigo que hoje é museu.",
+   "autor": "Мандрівниця",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3APalais_du_Louvre._Paris_01.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Palais du Louvre. Paris 01.jpg"
+  },
+  {
+   "local": "Catedral de Notre-Dame",
+   "arquivo": "fotos/paris-franca/catedral-de-notre-dame.jpg",
+   "largura": 800,
+   "altura": 927,
+   "descricao": "A Catedral de Notre-Dame ao pôr do sol, vista do outro lado do rio.",
+   "autor": "Antonin Subtil",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACath%C3%A9drale_Notre_Dame%2C_Paris_30_September_2015.jpg",
+   "esconder_na_pergunta": [
+    "d178cb93-f05c-5393-a276-3fec9ab6210a"
+   ],
+   "_commons": "File:Cathédrale Notre Dame, Paris 30 September 2015.jpg"
+  },
+  {
+   "local": "Arco do Triunfo",
+   "arquivo": "fotos/paris-franca/arco-do-triunfo.jpg",
+   "largura": 800,
+   "altura": 754,
+   "descricao": "O Arco do Triunfo, um arco de pedra gigante no meio de uma praça.",
+   "autor": "Alvesgaspar",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AArc_de_Triomphe_de_l%27%C3%89toile_in_July_2011.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Arc de Triomphe de l'Étoile in July 2011.jpg"
+  },
+  {
+   "local": "Palácio de Versalhes",
+   "arquivo": "fotos/paris-franca/palacio-de-versalhes.jpg",
+   "largura": 800,
+   "altura": 602,
+   "descricao": "Uma parte do Palácio de Versalhes, com janelas e enfeites dourados.",
+   "autor": "Cactus0625",
+   "licenca": "CC0",
+   "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_de_Versailles%2C_Paris.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Château de Versailles, Paris.jpg"
+  },
+  {
+   "local": "Montmartre e Sacré-Cœur",
+   "arquivo": "fotos/paris-franca/montmartre-e-sacre-coeur.jpg",
+   "largura": 800,
+   "altura": 1000,
+   "descricao": "A basílica do Sacré-Cœur, com suas cúpulas no alto do morro de Montmartre.",
+   "autor": "DXR",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ABasilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre%2C_Paris_18e_140223_2.jpg",
+   "esconder_na_pergunta": [
+    "8f8d54f1-aaf0-505d-a437-4c65a889cb8c"
+   ],
+   "_commons": "File:Basilique du Sacré-Cœur de Montmartre, Paris 18e 140223 2.jpg"
+  },
+  {
+   "local": "Rio Sena",
+   "arquivo": "fotos/paris-franca/rio-sena.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "Um barco de passeio navegando pelo rio Sena no fim da tarde.",
+   "autor": "Amimaunier",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AAtardecer_en_el_R%C3%ADo_Sena%2C_Par%C3%ADs.jpg",
+   "esconder_na_pergunta": [
+    "85a6fd55-ed5d-5b73-8e3a-badee30cf847"
+   ],
+   "_commons": "File:Atardecer en el Río Sena, París.jpg"
+  },
+  {
+   "local": "Jardim de Luxemburgo",
+   "arquivo": "fotos/paris-franca/jardim-de-luxemburgo.jpg",
+   "largura": 800,
+   "altura": 351,
+   "descricao": "O palácio do Jardim de Luxemburgo, com um gramado na frente.",
+   "autor": "DXR",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3APalais_du_Luxembourg%2C_South_View_140116_1.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Palais du Luxembourg, South View 140116 1.jpg"
+  }
+ ]
+}

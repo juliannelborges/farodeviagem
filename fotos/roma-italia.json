@@ -1,0 +1,128 @@
+{
+ "cidade": "roma-italia",
+ "fotos": [
+  {
+   "local": "Coliseu",
+   "arquivo": "fotos/roma-italia/coliseu.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "O Coliseu, a arena de pedra com muitos arcos, num dia de sol.",
+   "autor": "Sanjib Chaudhary",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AA_daytime_view_of_Colosseum%2C_Rome_2.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:A daytime view of Colosseum, Rome 2.jpg"
+  },
+  {
+   "local": "Fontana di Trevi",
+   "arquivo": "fotos/roma-italia/fontana-di-trevi.jpg",
+   "largura": 800,
+   "altura": 599,
+   "descricao": "A Fontana di Trevi, com estátuas de mármore e água azul.",
+   "autor": "Fiat 500e",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AFontana_di_Trevi_2023.jpg",
+   "esconder_na_pergunta": [
+    "8b4ebb40-369f-58d9-87d4-556afadee13e"
+   ],
+   "_commons": "File:Fontana di Trevi 2023.jpg"
+  },
+  {
+   "local": "Vaticano",
+   "arquivo": "fotos/roma-italia/vaticano.jpg",
+   "largura": 800,
+   "altura": 533,
+   "descricao": "A Praça de São Pedro, no Vaticano, com o obelisco e a basílica.",
+   "autor": "Silar",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3A2004_Saint_Peter%27s_Square.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:2004 Saint Peter's Square.jpg"
+  },
+  {
+   "local": "Capela Sistina",
+   "arquivo": "fotos/roma-italia/capela-sistina.jpg",
+   "largura": 800,
+   "altura": 1087,
+   "descricao": "O interior da Capela Sistina, com as paredes e o teto todos pintados.",
+   "autor": "The original uploader was Snowdog at Italian Wikipedia .",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ASistina-interno.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Sistina-interno.jpg"
+  },
+  {
+   "local": "Panteão",
+   "arquivo": "fotos/roma-italia/panteao.jpg",
+   "largura": 800,
+   "altura": 533,
+   "descricao": "A entrada do Panteão, com colunas enormes e a cúpula atrás.",
+   "autor": "Nhartmannphotos",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3APantheon_portico_and_dome%2C_Rome.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Pantheon portico and dome, Rome.jpg"
+  },
+  {
+   "local": "Fórum Romano",
+   "arquivo": "fotos/roma-italia/forum-romano.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "O Fórum Romano visto de cima, no centro da Roma antiga.",
+   "autor": "MarkusMark",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3A050ForoRomano.jpg",
+   "esconder_na_pergunta": [
+    "69086281-7a3f-54df-b58c-61610799b856"
+   ],
+   "_commons": "File:050ForoRomano.jpg"
+  },
+  {
+   "local": "Castelo de Sant'Angelo",
+   "arquivo": "fotos/roma-italia/castelo-de-sant-angelo.jpg",
+   "largura": 800,
+   "altura": 533,
+   "descricao": "O Castelo de Sant'Angelo e a ponte sobre o rio Tibre, refletidos na água.",
+   "autor": "BjoernEisbaer",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACastel_Sant_Angelo_%28Rome%29.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Castel Sant Angelo (Rome).jpg"
+  },
+  {
+   "local": "Boca da Verdade",
+   "arquivo": "fotos/roma-italia/boca-da-verdade.jpg",
+   "largura": 800,
+   "altura": 1067,
+   "descricao": "A Boca da Verdade, um disco de mármore grande e antigo.",
+   "autor": "Nicholas Gemini",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ABocca_della_Verit%C3%A0_01.jpg",
+   "esconder_na_pergunta": [
+    "3e3a7b6d-e052-558e-b54e-13a17e419e39"
+   ],
+   "_commons": "File:Bocca della Verità 01.jpg"
+  },
+  {
+   "local": "Villa Borghese",
+   "arquivo": "fotos/roma-italia/villa-borghese.jpg",
+   "largura": 800,
+   "altura": 450,
+   "descricao": "Um jardim da Villa Borghese, com pinheiros e uma casinha de relógio.",
+   "autor": "Mathieu BROSSAIS",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACasino_dell%27Orologio_%C3%A0_la_Villa_Borgh%C3%A8se.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Casino dell'Orologio à la Villa Borghèse.jpg"
+  }
+ ]
+}

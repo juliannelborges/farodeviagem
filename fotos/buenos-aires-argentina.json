@@ -1,0 +1,18 @@
+{
+ "cidade": "buenos-aires-argentina",
+ "fotos": [
+  {
+   "local": "Teatro Colón",
+   "arquivo": "fotos/buenos-aires-argentina/teatro-colon.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "A fachada do Teatro Colón, um prédio antigo e enfeitado.",
+   "autor": "Carocastours",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AEl_majestuoso_Teatro_Col%C3%B3n.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:El majestuoso Teatro Colón.jpg"
+  }
+ ]
+}
