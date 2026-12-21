@@ -1,4 +1,4 @@
-import{a as e,r as t}from"./index-9XvzMSP9.js";import{Z as n,i as r,l as i}from"./App-B2x5Y6Qy.js";var a=e(),o=`ia-permitida`,s=`A ${n} usa inteligência artificial`,c=`Para preparar perguntas, livros, músicas e curiosidades, a ${n} usa o Claude, uma inteligência artificial da empresa Anthropic.
+import{a as e,r as t}from"./index-D_EUPtQU.js";import{at as n,i as r,l as i}from"./App-Bfdb7D5L.js";var a=e(),o=`ia-permitida`,s=`A ${n} usa inteligência artificial`,c=`Para preparar perguntas, livros, músicas e curiosidades, a ${n} usa o Claude, uma inteligência artificial da empresa Anthropic.
 
 Enviamos só o nome da cidade e o foco que vocês escreverem. Não enviamos e-mail, nomes, progresso nem as perguntas da família.
 
