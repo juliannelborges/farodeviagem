@@ -1,0 +1,1 @@
+import{o as e}from"./engine-DVJBzd5d.js";import{G as t,M as n,P as r,W as i}from"./App-fSGAExfQ.js";import{t as a}from"./useLoad-CgSS9M72.js";async function o(a){let o=await n(a),[s,c]=await Promise.all([r(a),i(o.group_id)]),l=await t(c.map(e=>e.id),s.map(e=>e.id));return{gc:o,pack:e(s),players:c,progress:l}}var s=e=>a(()=>o(e),[e]);export{s as t};
