@@ -1,0 +1,102 @@
+{
+ "cidade": "rio-de-janeiro-brasil",
+ "fotos": [
+  {
+   "local": "Pão de Açúcar",
+   "arquivo": "fotos/rio-de-janeiro-brasil/pao-de-acucar.jpg",
+   "largura": 800,
+   "altura": 488,
+   "descricao": "O Pão de Açúcar visto do mar, com um veleiro passando.",
+   "autor": "Barbara Palermo",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AA_partir_das_Enseadas-_P%C3%A3o_de_A%C3%A7%C3%BAcar.JPG",
+   "esconder_na_pergunta": [],
+   "_commons": "File:A partir das Enseadas- Pão de Açúcar.JPG"
+  },
+  {
+   "local": "Escadaria Selarón",
+   "arquivo": "fotos/rio-de-janeiro-brasil/escadaria-selaron.jpg",
+   "largura": 800,
+   "altura": 530,
+   "descricao": "Os degraus da Escadaria Selarón, cobertos de azulejos coloridos.",
+   "autor": "Balou46",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ABR-rio-esc-selaron-1.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:BR-rio-esc-selaron-1.jpg"
+  },
+  {
+   "local": "Praia de Copacabana",
+   "arquivo": "fotos/rio-de-janeiro-brasil/praia-de-copacabana.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "A orla de Copacabana, com a avenida, o calçadão e o mar ao fundo.",
+   "autor": "Francisco Anzola",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AAvenida_Atlantica_%284590357394%29.jpg",
+   "esconder_na_pergunta": [
+    "9eb9b700-6f38-5d1b-8c59-303507cd9a9e"
+   ],
+   "_commons": "File:Avenida Atlantica (4590357394).jpg"
+  },
+  {
+   "local": "Jardim Botânico",
+   "arquivo": "fotos/rio-de-janeiro-brasil/jardim-botanico.jpg",
+   "largura": 800,
+   "altura": 379,
+   "descricao": "Um caminho entre árvores floridas no Jardim Botânico.",
+   "autor": "Tania Freire",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AArboreto_do_Jardim_Bot%C3%A2nico%2C_Rio_de_Janeiro.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Arboreto do Jardim Botânico, Rio de Janeiro.jpg"
+  },
+  {
+   "local": "AquaRio",
+   "arquivo": "fotos/rio-de-janeiro-brasil/aquario.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "Um tanque do AquaRio, com peixes e uma raia nadando.",
+   "autor": "Jorge Brazil from Rio de Janeiro, Brazil",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AAquaRio_-_Rio_de_Janeiro_Aquarium_%2834316713642%29.jpg",
+   "esconder_na_pergunta": [
+    "ccf3154c-3876-5ac5-8fd3-748220c2c0ac"
+   ],
+   "_commons": "File:AquaRio - Rio de Janeiro Aquarium (34316713642).jpg"
+  },
+  {
+   "local": "Floresta da Tijuca",
+   "arquivo": "fotos/rio-de-janeiro-brasil/floresta-da-tijuca.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "A mata da Floresta da Tijuca, com a cidade lá embaixo.",
+   "autor": "Surance",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AP5131148aaa.JPG",
+   "esconder_na_pergunta": [],
+   "_commons": "File:P5131148aaa.JPG"
+  },
+  {
+   "local": "Bondinho de Santa Teresa",
+   "arquivo": "fotos/rio-de-janeiro-brasil/bondinho-de-santa-teresa.jpg",
+   "largura": 800,
+   "altura": 474,
+   "descricao": "Os trilhos do bondinho de Santa Teresa, com prédios do centro ao fundo.",
+   "autor": "Rodrigo Soldon from Rio de Janeiro, Brazil",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AArcos_da_Lapa_e_Catedral_Metropolitana_do_Rio_de_Janeiro_%283770050613%29.jpg",
+   "esconder_na_pergunta": [
+    "6c712e23-34d1-5142-81f9-3e9debe6c1a8"
+   ],
+   "_commons": "File:Arcos da Lapa e Catedral Metropolitana do Rio de Janeiro (3770050613).jpg"
+  }
+ ]
+}

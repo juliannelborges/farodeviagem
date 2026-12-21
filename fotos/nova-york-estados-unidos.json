@@ -1,0 +1,152 @@
+{
+ "cidade": "nova-york-estados-unidos",
+ "fotos": [
+  {
+   "local": "Central Park Zoo",
+   "arquivo": "fotos/nova-york-estados-unidos/central-park-zoo.jpg",
+   "largura": 800,
+   "altura": 531,
+   "descricao": "Pedras e plantas do zoológico do Central Park, com prédios altos atrás.",
+   "autor": "Javier Kohen",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACentral_Park_Zoo.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Central Park Zoo.jpg"
+  },
+  {
+   "local": "Wollman Rink",
+   "arquivo": "fotos/nova-york-estados-unidos/wollman-rink.jpg",
+   "largura": 800,
+   "altura": 637,
+   "descricao": "A pista de patinação no gelo do Central Park, cheia de neve em volta.",
+   "autor": "Tomás Fano",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACentral_Park_Wollman_Rink.jpg",
+   "esconder_na_pergunta": [
+    "ea334920-25e2-5d70-911e-02fd8c04c837"
+   ],
+   "_commons": "File:Central Park Wollman Rink.jpg"
+  },
+  {
+   "local": "Gilder Center",
+   "arquivo": "fotos/nova-york-estados-unidos/gilder-center.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "O saguão do Gilder Center, com paredes curvas que lembram uma caverna.",
+   "autor": "Epicgenius",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AAMNH_Mar_2026_01.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:AMNH Mar 2026 01.jpg"
+  },
+  {
+   "local": "Rockefeller Center",
+   "arquivo": "fotos/nova-york-estados-unidos/rockefeller-center.jpg",
+   "largura": 800,
+   "altura": 1779,
+   "descricao": "O prédio principal do Rockefeller Center, visto de baixo.",
+   "autor": "Kidfly182",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3A30_Rockefeller_Center_August_2024.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:30 Rockefeller Center August 2024.jpg"
+  },
+  {
+   "local": "Madison Square Garden",
+   "arquivo": "fotos/nova-york-estados-unidos/madison-square-garden.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "O Madison Square Garden, uma arena redonda no meio dos prédios.",
+   "autor": "Vintage Fan 5678",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AMadison_Square_Garden_in_August_2015_in_New_York_City.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Madison Square Garden in August 2015 in New York City.jpg"
+  },
+  {
+   "local": "Chelsea Market",
+   "arquivo": "fotos/nova-york-estados-unidos/chelsea-market.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "A entrada do Chelsea Market, com um táxi amarelo na frente.",
+   "autor": "Mack Male from Edmonton, AB, Canada",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AChelsea_Market_%2811600346133%29.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Chelsea Market (11600346133).jpg"
+  },
+  {
+   "local": "Hudson Yards",
+   "arquivo": "fotos/nova-york-estados-unidos/hudson-yards.jpg",
+   "largura": 800,
+   "altura": 327,
+   "descricao": "Os prédios novos de Hudson Yards vistos do outro lado do rio.",
+   "autor": "Oleg Yunakov",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AHudson_Yards_neighborhood_skyline_viewed_across_the_river.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Hudson Yards neighborhood skyline viewed across the river.jpg"
+  },
+  {
+   "local": "Ellis Island",
+   "arquivo": "fotos/nova-york-estados-unidos/ellis-island.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "Um pátio do prédio principal de Ellis Island.",
+   "autor": "Magpieturtle",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ACourtyard_at_Ellis_Island.jpg",
+   "esconder_na_pergunta": [
+    "30e77017-2acb-505a-a39c-a2ee0f0a6f32"
+   ],
+   "_commons": "File:Courtyard at Ellis Island.jpg"
+  },
+  {
+   "local": "Staten Island Ferry",
+   "arquivo": "fotos/nova-york-estados-unidos/staten-island-ferry.jpg",
+   "largura": 800,
+   "altura": 600,
+   "descricao": "Uma balsa laranja de Staten Island atravessando a baía.",
+   "autor": "Daniel from Glasgow, United Kingdom",
+   "licenca": "CC BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AStaten_Island_Ferry_%286659962623%29.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Staten Island Ferry (6659962623).jpg"
+  },
+  {
+   "local": "Bondinho de Roosevelt Island",
+   "arquivo": "fotos/nova-york-estados-unidos/bondinho-de-roosevelt-island.jpg",
+   "largura": 800,
+   "altura": 533,
+   "descricao": "Uma cabine vermelha do bondinho de Roosevelt Island, pendurada nos cabos.",
+   "autor": "Ryan Joseph Daley",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ARoosevelt_Island_Tram_Car.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Roosevelt Island Tram Car.jpg"
+  },
+  {
+   "local": "Museum of the Moving Image",
+   "arquivo": "fotos/nova-york-estados-unidos/museum-of-the-moving-image.jpg",
+   "largura": 800,
+   "altura": 644,
+   "descricao": "O prédio branco do Museum of the Moving Image, no Queens.",
+   "autor": "NickCPrior",
+   "licenca": "CC BY-SA 3.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3AMOMI.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:MOMI.jpg"
+  }
+ ]
+}

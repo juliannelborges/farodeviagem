@@ -1,0 +1,44 @@
+{
+ "cidade": "toronto-canada",
+ "fotos": [
+  {
+   "local": "Casa Loma",
+   "arquivo": "fotos/toronto-canada/casa-loma.jpg",
+   "largura": 800,
+   "altura": 1201,
+   "descricao": "Um pedaço da Casa Loma, com torres e varandas de castelo.",
+   "autor": "Thomas1313",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3A2020-09-08_Casa_Loma_005.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:2020-09-08 Casa Loma 005.jpg"
+  },
+  {
+   "local": "Ilhas de Toronto",
+   "arquivo": "fotos/toronto-canada/ilhas-de-toronto.jpg",
+   "largura": 800,
+   "altura": 532,
+   "descricao": "Um canal nas Ilhas de Toronto, com um veleiro e muitas árvores.",
+   "autor": "Rudolf Cohilj from Düsseldorf, Germany",
+   "licenca": "CC BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ABoating_in_the_Toronto_Islands.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Boating in the Toronto Islands.jpg"
+  },
+  {
+   "local": "Royal Ontario Museum",
+   "arquivo": "fotos/toronto-canada/royal-ontario-museum.jpg",
+   "largura": 800,
+   "altura": 490,
+   "descricao": "O Royal Ontario Museum, com o prédio antigo e a parte nova de vidro, The Crystal.",
+   "autor": "Maksim Sokolov (Maxergon)",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File%3ARoyal_Ontario_Museum_in_Fall_2021.jpg",
+   "esconder_na_pergunta": [],
+   "_commons": "File:Royal Ontario Museum in Fall 2021.jpg"
+  }
+ ]
+}
