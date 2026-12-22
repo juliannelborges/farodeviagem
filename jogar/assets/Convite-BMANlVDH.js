@@ -1,0 +1,1 @@
+import{a as e,r as t}from"./index-DLFQNfMz.js";import{b as n,f as r,ln as i,on as a,s as o}from"./App-C2fDrWve.js";var s=e(),c=t();function l({params:e}){return(0,s.useEffect)(()=>{o(i(a,{codigo:e.codigo??``}),{replace:!0})},[e.codigo]),(0,c.jsx)(n,{titulo:`Abrindo o convite`,children:(0,c.jsx)(r,{})})}export{l as default};
