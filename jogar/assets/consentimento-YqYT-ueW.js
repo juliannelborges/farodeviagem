@@ -1,7 +1,0 @@
-import{a as e,r as t}from"./index-CPp35Czs.js";import{i as n,l as r,xt as i}from"./App-fSGAExfQ.js";var a=e(),o=`ia-permitida`,s=`A ${i} usa inteligência artificial`,c=`Para preparar perguntas, livros, músicas e curiosidades, a ${i} usa o Claude, uma inteligência artificial da empresa Anthropic.
-
-Enviamos só o nome da cidade e o foco que vocês escreverem. Não enviamos e-mail, nomes, progresso nem as perguntas da família.
-
-Você pode desligar quando quiser, em Minha conta.`;async function l(e){try{let t=await e.getItem(o);return!!t&&JSON.parse(t)?.v===1}catch{return!1}}async function u(e,t=Date.now()){await e.setItem(o,JSON.stringify({v:1,at:t}))}async function d(e){await e.removeItem(o)}var f=t(),p={getItem:async e=>{try{return window.localStorage.getItem(e)}catch{return null}},setItem:async(e,t)=>{try{window.localStorage.setItem(e,t)}catch{}},removeItem:async e=>{try{window.localStorage.removeItem(e)}catch{}}};function m(){let[e,t]=(0,a.useState)(!1),i=(0,a.useRef)(null),o=e=>{e&&u(p).catch(()=>{}),t(!1),i.current?.(e),i.current=null};return{pedir:async()=>await l(p)?!0:new Promise(e=>{i.current=e,t(!0)}),dialogo:(0,f.jsxs)(r,{aberto:e,titulo:s,onFechar:()=>o(!1),children:[c.split(`
-
-`).map((e,t)=>(0,f.jsx)(`p`,{children:e},t)),(0,f.jsxs)(`div`,{className:`dialogo-botoes`,children:[(0,f.jsx)(n,{tipo:`secundario`,onClick:()=>o(!1),autoFocus:!0,children:`Agora não`}),(0,f.jsx)(n,{onClick:()=>o(!0),children:`Concordo`})]})]})}}export{d as i,m as n,l as r,p as t};

@@ -1,1 +1,0 @@
-import{a as e,r as t}from"./index-CPp35Czs.js";import{Dt as n,m as r,o as i,t as a,wt as o}from"./App-fSGAExfQ.js";var s=e(),c=t();function l({params:e}){return(0,s.useEffect)(()=>{a(n(o,{codigo:e.codigo??``}),{replace:!0})},[e.codigo]),(0,c.jsx)(r,{titulo:`Abrindo o convite`,children:(0,c.jsx)(i,{})})}export{l as default};
