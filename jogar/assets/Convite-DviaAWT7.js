@@ -1,1 +1,0 @@
-import{a as e,r as t}from"./index-DyU4bPdK.js";import{gn as n,p as r,s as i,x as a,yn as o}from"./App-Dz30r-A9.js";var s=e(),c=t();function l({params:e}){return(0,s.useEffect)(()=>{i(o(n,{codigo:e.codigo??``}),{replace:!0})},[e.codigo]),(0,c.jsx)(a,{titulo:`Abrindo o convite`,children:(0,c.jsx)(r,{})})}export{l as default};
