@@ -1,0 +1,1 @@
+import{a as e,r as t}from"./index-6s5Kv6So.js";import{Jn as n,Zn as r,p as i,s as a,x as o}from"./App-Beiosp8B.js";var s=e(),c=t();function l({params:e}){return(0,s.useEffect)(()=>{a(r(n,{codigo:e.codigo??``}),{replace:!0})},[e.codigo]),(0,c.jsx)(o,{titulo:`Abrindo o convite`,children:(0,c.jsx)(i,{})})}export{l as default};

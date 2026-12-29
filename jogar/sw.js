@@ -1,6 +1,7 @@
-const CACHE = "faro-jogo-ffc3961d064b";
-const FILES = ["./","assets/App-DNJECFnx.js","assets/Biblioteca-DY3kYK-w.js","assets/Cidade-DEnH6tT0.js","assets/Convite-BzLGyRe1.js","assets/Curiosidades-BvrSx3JX.js","assets/Desafio-CJRcIFs-.js","assets/DesafioOnline-D6phumA1.js","assets/Entrar-MGgex3yj.js","assets/EntrarNoGrupo-DF6SjjH_.js","assets/Familia-CjP0DIOl.js","assets/FamiliaForm-S5n9OL2F.js","assets/Grupo-BnLEifj4.js","assets/Grupos-DIKFpDXo.js","assets/ListaDeCuriosidades-DUu3kwGq.js","assets/Livros-Cq9ZiAeb.js","assets/Moeda-Dr8Df3f3.js","assets/Musica-DrlzUuft.js","assets/NaoEncontrada-BiI62CPb.js","assets/NovoGrupo-fpt7eLs-.js","assets/Treino-BQe1M2Dq.js","assets/cidades-BndpQt60.js","assets/consentimento-Ot5gwDGf.js","assets/familia-Co3uWRUy.js","assets/familyQuestion-C_b6zIz7.js","assets/fotos-C4_fOQOo.js","assets/index-CXgjJMWX.js","assets/index-DJis-8dK.css","assets/invite-CZNq9OKc.js","assets/logo-faro-de-viagem-claro-VPDmOa_b.png","assets/pacotes-DdCY5L-_.js","assets/pergunta-D8DJUNVW.js","assets/raposa-faro-de-viagem-app-DcX3ZOYY.png","assets/treino-X5n41WHW.js","assets/voz-DV_SuLQw.js","fundo-cartografico.css","mapa-mundi.svg"];
+const CACHE = "faro-jogo-5fd0ad6d172f";
+const FILES = ["./","assets/App-Beiosp8B.js","assets/Biblioteca-CUCXv3dV.js","assets/Cidade-bHXAaWXW.js","assets/Convite-DZZ6Y2We.js","assets/Curiosidades-BT3U0MOF.js","assets/Desafio-OZ6FKv7R.js","assets/DesafioOnline-DmVreLWJ.js","assets/Entrar-CAjX2oQG.js","assets/EntrarNoGrupo-CPJAkRAg.js","assets/Familia-DFch0hXy.js","assets/FamiliaForm-k2Z776Kp.js","assets/Grupo-LlHzHkxt.js","assets/Grupos-CRvZawzZ.js","assets/ListaDeCuriosidades-DXtMyTbz.js","assets/Livros-2X0qHpyd.js","assets/Moeda-Bv3zhbjB.js","assets/Musica-Cv1Rd9-v.js","assets/NaoEncontrada-D0VndQAp.js","assets/NovoGrupo-xH78889H.js","assets/Treino-vgi3_KQt.js","assets/cidades-wZ4krb0d.js","assets/consentimento-B1KmZM-a.js","assets/familia-DtDmTL_Q.js","assets/familyQuestion-BWO0n_Tp.js","assets/fotos-BbO0N9TE.js","assets/index-6s5Kv6So.js","assets/index-DJis-8dK.css","assets/invite-CZNq9OKc.js","assets/logo-faro-de-viagem-claro-VPDmOa_b.png","assets/pacotes-COWBu1HC.js","assets/pergunta-BHpszkcF.js","assets/raposa-faro-de-viagem-app-DcX3ZOYY.png","assets/treino-CUfUkd3g.js","assets/voz-DdaBmxOi.js","fundo-cartografico.css","mapa-mundi.svg"];
 const HOME = new URL("./", self.location).href;
+const FOTOS = new URL("/fotos/", self.location).href;
 const ESPERA_MS = 4000;
 
 self.addEventListener("install", (e) => {
@@ -23,7 +24,11 @@ async function rede(req, chave) {
 }
 self.addEventListener("fetch", (e) => {
   const { request } = e;
-  if (request.method !== "GET" || !request.url.startsWith(HOME)) return;
+  if (request.method !== "GET") return;
+  // Fotos dos lugares: a guardada com a cidade baixada ou, se não houver, a da rede. Não guarda nada aqui.
+  if (request.url.startsWith(FOTOS) && request.url.endsWith(".jpg"))
+    return e.respondWith(caches.match(request.url, { cacheName: "faro-fotos" }).then((r) => r || fetch(request)));
+  if (!request.url.startsWith(HOME)) return;
   if (request.mode === "navigate") return e.respondWith(rede(request, HOME));
   // Arquivos de assets/ têm o conteúdo no nome: o guardado é sempre o certo.
   // Procura em todas as versões: a página nova pode estar aberta com o service worker antigo ainda no controle.
