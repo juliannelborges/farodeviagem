@@ -1,1 +1,0 @@
-var e=/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{6}$/;function t(t){let n=String(t??``).toUpperCase().replace(/[^A-Z0-9]/g,``);return e.test(n)?n:null}function n(e){let n=String(e??``).match(/convite\/([A-Za-z0-9-]+)/);return n?t(n[1]):null}function r(e,t){return`${e.split(`#`)[0].split(`?`)[0]}#/convite/${encodeURIComponent(t)}`}export{n,r,t};
